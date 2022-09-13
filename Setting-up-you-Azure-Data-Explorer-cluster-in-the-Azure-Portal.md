@@ -4,7 +4,7 @@
 
 2. In the Azure portal menu: go to Azure Data Explorer cluster
 
-![Alt text](/images/1_click_adx.png)
+![Alt text](images/1_click_adx.png)
 3. Create a new Azure Data explorer cluster
 ![Alt text](/images/2_create_adx.png)
 
