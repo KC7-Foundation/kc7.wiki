@@ -68,8 +68,3 @@ You will find your kusto url variables in the overview section of your ADX clust
 ![Alt text](assets/5_get_cluster_vars.png)
 
 
-### Adding a new user the database
-
-```
-.add database SecurityLogs users ('msauser=<user@emaill.com>')
-```
