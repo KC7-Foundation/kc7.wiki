@@ -48,6 +48,7 @@ def gen_inbound_mail(recipient: Employee, actor: Actor, time: float) -> None:
 | OutboundBrowsing | Represents web-browsing egressing from the company network. Also contains functions used to generate web-browsing activity.              |
 | Endpoint         | Represents files and processes running on employee machines. Also contains functions used to generate endpoint activity.                 |
 | Infrastructure   | Represents an internally consistent passiveDNS system (e.g. domain to ip mapping). Also contians functions used to generate dns records. |
+| Actor | Represents an adversary. Actor functions leverage actor objects/attributes to generate themed "malicious" activity in the various log types. |
 | Logging          | Used to send logs to the database in Azure Data Explorer                                                                                 |
 | Trigger          | Functions that chain together modules to produce a sequence of events. E.g. Email -> User clicks link -> Filedownload -> C2 beacon       |
 | Helpers          | Misc helper classes and functions used in the project                                                                                    |
