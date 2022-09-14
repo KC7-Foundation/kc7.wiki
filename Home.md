@@ -56,3 +56,33 @@ def gen_inbound_mail(recipient: Employee, actor: Actor, time: float) -> None:
 ## How actors are defined
 
 Actors referent to malicious adversaries. These are modeled in a class within the `Actors` module. However, users can instantiate actors via `yaml` files in the `actor_configs` directory
+
+```yaml
+Name : Flying Purple Vikings
+effectiveness: 50
+domain_themes:
+  - vikings
+  - thor
+  - hammer
+  - norse
+  - mountain
+sender_themes: 
+  - oden
+  - lokif
+  - asgard
+  - fenrir
+  - astrid
+  - jormungand
+  - freya
+subject_themes:
+  - security
+  - alert
+  - urgent
+  - grand
+  - banquet
+tlds:
+  - info
+  - io
+spoof_email: True
+
+```
