@@ -38,7 +38,7 @@ def gen_inbound_mail(recipient: Employee, actor: Actor, time: float) -> None:
     )
 ```
 
-## Curent modules:
+## Curent Modules
 
 | Module Name      | Description                                                                                                                              |
 |------------------|------------------------------------------------------------------------------------------------------------------------------------------|
