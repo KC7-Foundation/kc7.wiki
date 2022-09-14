@@ -6,9 +6,9 @@ The core of the project is a series of modules that are chained together to gene
 
 ## How Modules are structured
 
-Each modules consists of a data model, and controllers with leverage the data model to generate activity.
+Each modules consists of a data model + controllers that leverage the data model to generate activity.
 
-Example organization module
+Example organization module:
 
 ```
 ├── email.py
@@ -19,24 +19,24 @@ In this example, `email.py` contains the data model -> `class Email:`
 
 `email_controller.py` contains functions that build on the Email class. E.g. `gen_inbound_mail():`
 
-python```
-    from app.server.modules.email.email import Email
+```python
+from app.server.modules.email.email import Email
 
-    def gen_inbound_mail(recipient: Employee, actor: Actor, time: float) -> None:
-        
-        email = Email(
-            time=time,
-            sender=actor.get_sender_address(),
-            recipient=recipient.email_addr,
-            subject=actor.get_email_subject(),
-            reply_to=reply_to,
-            link=link,
-            domain=domain,
-            actor=actor,
-            accepted=random.choices([True, False], weights=(80, 20), k=1)[0],
-            authenticity=actor.effectiveness
-        )
-    ```
+def gen_inbound_mail(recipient: Employee, actor: Actor, time: float) -> None:
+    
+    email = Email(
+        time=time,
+        sender=actor.get_sender_address(),
+        recipient=recipient.email_addr,
+        subject=actor.get_email_subject(),
+        reply_to=reply_to,
+        link=link,
+        domain=domain,
+        actor=actor,
+        accepted=random.choices([True, False], weights=(80, 20), k=1)[0],
+        authenticity=actor.effectiveness
+    )
+```
 
 ## Curent modules:
 
@@ -54,3 +54,5 @@ python```
 
 
 ## How actors are defined
+
+Actors referent to malicious adversaries. These are modeled in a class within the `Actors` module. However, users can instantiate actors via `yaml` files in the `actor_configs` directory
