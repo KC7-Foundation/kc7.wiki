@@ -1,3 +1,7 @@
+You can generate a shared access token for Azure blob storage
+<img width="273" alt="image" src="https://user-images.githubusercontent.com/9474932/192072969-52507075-52d0-4f56-a54b-fc50bfd30a1b.png">
+
+
 ```kusto
 
 .export
