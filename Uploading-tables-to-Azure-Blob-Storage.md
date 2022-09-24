@@ -1,4 +1,3 @@
-## Sharing your tables via Azure blob storage. 
 
 You can generate a shared access token for Azure blob storage
 
