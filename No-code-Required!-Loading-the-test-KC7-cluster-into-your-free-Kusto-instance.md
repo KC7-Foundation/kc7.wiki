@@ -1,3 +1,19 @@
+## Create a free Kusto cluster
+
+To create a free Kusto cluster all you need is either a Microsoft account (MSA) or Azure Active Directory (AAD) identity. Create your cluster here:[ https://aka.ms/kustofree](https://aka.ms/kustofree)
+and copy the highlighted Cluster URI
+
+![image](https://user-images.githubusercontent.com/9474932/192073425-f0559522-58a5-4bbf-81f7-3218f1e24154.png)
+
+
+Next, click on the “Query” button, that will take you to the query editor, alternatively you can click on the link “open in Kusto Explorer” to use the Kusto Explorer desktop tool:
+
+![image](https://user-images.githubusercontent.com/9474932/192073446-d7ffa884-1ec6-40a7-85da-d9366a5e23d0.png)
+
+
+## Load the data
+
+Paste the following KQL script into the query editor and run it. Make sure that you wait around 10 seconds for the script to complete. The script is creating a new table and loading the file located in Azure blob storage to this table. Your task is to sum the values in the “Score” column.
 
 
 ```kusto
