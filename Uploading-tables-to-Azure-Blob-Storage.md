@@ -1,7 +1,20 @@
 
 You can generate a shared access token for Azure blob storage
 
+Step1: Create a storage account
+
+Step2: Create 
+
+![image](https://user-images.githubusercontent.com/9474932/197587060-bdf00071-5db1-483c-8953-46f983e223e6.png)
+
+Click on "containers" in the left menu and create a new blob storage container
+
+Step3: Get the shared access token for your new storage container
+
 <img width="273" alt="image" src="https://user-images.githubusercontent.com/9474932/192072969-52507075-52d0-4f56-a54b-fc50bfd30a1b.png">
+
+
+
 
 Then run the following command to export your tables to Azure blob storage. These can be reimported by other later.
 
