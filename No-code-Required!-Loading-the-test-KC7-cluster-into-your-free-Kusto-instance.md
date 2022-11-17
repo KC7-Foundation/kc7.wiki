@@ -67,8 +67,7 @@ Paste the following KQL script into the query editor and run it. Make sure that 
 
 
 ### For Krusty Krab themed Dataset:
-```
-kusto
+```kusto
 .execute database script <|
 // Create tables for the data
 .create table ['PassiveDns']
