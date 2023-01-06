@@ -80,6 +80,7 @@ Paste the following KQL script into the query editor and run it. Make sure that 
 
 Download other datasets in our data repository. You can find the training guides that go along with them. 
 
+https://github.com/kkneomis/kc7_data
 
 
 
