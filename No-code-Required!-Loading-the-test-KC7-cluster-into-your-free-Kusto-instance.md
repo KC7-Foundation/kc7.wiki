@@ -32,6 +32,23 @@ Paste the following KQL script into the query editor and run it. Make sure that 
 .create table PassiveDns (ip: string, domain: string) 
 .create table ProcessEvents (timestamp: string, parent_process_name: string, parent_process_hash: string, process_commandline: string, process_name: string, process_hash: string, hostname: string) 
 .create table AuthenticationEvents (timestamp: string, hostname: string, src_ip: string, user_agent: string, username: string, result: string, password_hash: string) 
+// Import data
+.ingest into table Email ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/Email.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table Employees ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/Employees.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table FileCreationEvents ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/FileCreationEvents.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table OutboundBrowsing ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/OutboundBrowsing.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table PassiveDns ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs/PassiveDns2.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table AuthenticationEvents ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/AuthenticationEvents.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table InboundBrowsing ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/InboundBrowsing.csv.gz') with 
+(ignoreFirstRecord=true)
+.ingest into table ProcessEvents ('https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/ProcessEvents.csv.gz') with 
+(ignoreFirstRecord=true)
 ```
 
 # Download the training guide
