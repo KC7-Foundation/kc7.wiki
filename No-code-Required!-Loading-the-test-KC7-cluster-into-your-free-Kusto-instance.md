@@ -1,6 +1,6 @@
 ## Video (intruction below)
 
-[![KC7 Youtube Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/aHJxEHIHq0k)
+[![KC7 Youtube Video](https://github.com/kkneomis/kc7/blob/master/readme_assets/kc7_video.png)](https://youtu.be/aHJxEHIHq0k)
 
 
 ## Create a free Kusto cluster
