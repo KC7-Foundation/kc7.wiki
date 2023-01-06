@@ -1,3 +1,8 @@
+## Video (intruction below)
+
+[![KC7 Youtube Video](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/aHJxEHIHq0k)
+
+
 ## Create a free Kusto cluster
 
 To create a free Kusto cluster all you need is either a Microsoft account (MSA) or Azure Active Directory (AAD) identity. Create your cluster here:[ https://aka.ms/kustofree](https://aka.ms/kustofree)
@@ -9,6 +14,14 @@ and copy the highlighted Cluster URI
 Next, click on the “Query” button, that will take you to the query editor, alternatively you can click on the link “open in Kusto Explorer” to use the Kusto Explorer desktop tool:
 
 ![image](https://user-images.githubusercontent.com/9474932/192073446-d7ffa884-1ec6-40a7-85da-d9366a5e23d0.png)
+
+
+
+### Want more datasets?
+
+Download other datasets in our data repository. You can find the training guides that go along with them. 
+
+
 
 
 ## Load the data
