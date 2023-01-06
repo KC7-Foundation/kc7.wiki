@@ -1,4 +1,5 @@
 <base target="_blank">
+
 ## Watch this short video (written instruction below)
 
 [![KC7 Youtube Video](https://github.com/kkneomis/kc7/blob/master/readme_assets/kc7_video.png)](https://youtu.be/aHJxEHIHq0k)
