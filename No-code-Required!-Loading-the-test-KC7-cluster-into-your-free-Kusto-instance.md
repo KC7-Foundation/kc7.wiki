@@ -58,6 +58,10 @@ Paste the following KQL script into the query editor and run it. Make sure that 
 [![KC7 training guide](https://github.com/kkneomis/kc7/raw/master/readme_assets/kc7training.png)](https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/KC7%20Training%20-%20Envolve%20Labs.pdf)
 
 
+### Need help?
+
+Send us a message on twitter! https://twitter.com/KC7cyber
+
 ### Want more datasets?
 
 Download other datasets in our data repository. You can find the training guides that go along with them. 
