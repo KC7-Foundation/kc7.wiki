@@ -73,7 +73,7 @@ Paste the following KQL script into the query editor and run it. Make sure that 
 
 # Download the training guide
 
-[![KC7 training guide](https://github.com/kkneomis/kc7/blob/master/readme_assets/training%20guide.png)](https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/KC7%20Training%20-%20Envolve%20Labs.pdf)
+[![KC7 training guide](https://github.com/kkneomis/kc7/raw/master/readme_assets/kc7training.png)](https://github.com/kkneomis/kc7_data/raw/main/envolvelabs2/KC7%20Training%20-%20Envolve%20Labs.pdf)
 
 
 ### Want more datasets?
