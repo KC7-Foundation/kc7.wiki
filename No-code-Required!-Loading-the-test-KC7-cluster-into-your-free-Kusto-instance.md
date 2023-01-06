@@ -24,6 +24,8 @@ Paste the following KQL script into the query editor and run it. Make sure that 
 
 
 ```kusto
+.execute database script <|
+// Create tables for the data
 .create table Email (event_time: string, sender: string, reply_to: string, recipient: string, subject: string, accepted: bool, link: string) 
 .create table Employees (timestamp: string, name: string, user_agent: string, ip_addr: string, email_addr: string, company_domain: string, username: string, role: string, hostname: string) 
 .create table FileCreationEvents (timestamp: string, hostname: string, sha256: string, path: string, filename: string, size: int) 
