@@ -4,6 +4,12 @@ This project is written in python and Flask.
 
 The core of the project is a series of modules that are chained together to generate logs that can correlated. That is, events and timing in one log source are consistent and verifiable in other log sources.
 
+[Jeremy Wiedner](https://twitter.com/JeremyWiedner) Wrote better documentation than we did! You can check out his blocks below, or continue reading.
+
+https://cybersheepdog.wordpress.com/2023/02/03/kc7-intrusion-analysis/
+https://cybersheepdog.wordpress.com/2023/02/06/kc7-scoreboard/
+https://cybersheepdog.wordpress.com/2023/02/08/kc7-intrusion-analysis-data-customization/
+
 ## How Modules are structured
 
 Each modules consists of a data model + controllers that leverage the data model to generate activity.
