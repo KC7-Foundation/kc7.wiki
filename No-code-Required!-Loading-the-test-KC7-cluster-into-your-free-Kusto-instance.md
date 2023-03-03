@@ -1,3 +1,3 @@
-Get the data @ kc7cyber.com/data
+Get the data @ (https://kc7cyber.com/data)[https://kc7cyber.com/data]
 
-Get the guide @ kc7cyber.com/guide1
+Get the guide @ (https://kc7cyber.com/data)[https://kc7cyber.com/guide1]
