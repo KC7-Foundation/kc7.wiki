@@ -83,6 +83,8 @@ Then run the following command to export your tables to Azure blob storage. Thes
 .show operation aeccb322-9bd4-451c-b078-75dae97ad626 details
 ```
 
+Better yet use this query to create all the export commands
+
 
 ```kusto
 // List all tables in the database
