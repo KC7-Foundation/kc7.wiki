@@ -81,3 +81,14 @@ Then run the following command to export your tables to Azure blob storage. Thes
 
 
 .show operation aeccb322-9bd4-451c-b078-75dae97ad626 details```
+
+
+
+```
+// List all tables in the database
+.show tables 
+// Generate export command for each table
+| extend ExportCommand = strcat(".export async compressed to csv (h@'SAS URL') with (sizeLimit=1000000000, namePrefix='", DatabaseName,"_", TableName, "', includeHeaders='all', encoding='UTF8NoBOM') <| ", TableName)
+// Display the table names, database names, and their corresponding export commands
+| project TableName, DatabaseName, ExportCommand
+```
