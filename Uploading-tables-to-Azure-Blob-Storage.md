@@ -88,7 +88,7 @@ Then run the following command to export your tables to Azure blob storage. Thes
 // List all tables in the database
 .show tables 
 // Generate export command for each table
-| extend ExportCommand = strcat(".export async compressed to csv (h@'SAS URL') with (sizeLimit=1000000000, namePrefix='", DatabaseName,"_", TableName, "', includeHeaders='all', encoding='UTF8NoBOM') <| ", TableName)
+| extend ExportCommand = strcat(".export async compressed to csv (h@'https://blobname.blob.core.windows.net/storagename",DatabaseName,"secretsnstuff') with (sizeLimit=1000000000, namePrefix='", DatabaseName,"_", TableName, "', includeHeaders='all', encoding='UTF8NoBOM') <| ", TableName)
 // Display the table names, database names, and their corresponding export commands
 | project TableName, DatabaseName, ExportCommand
 ```
