@@ -80,7 +80,7 @@ Then run the following command to export your tables to Azure blob storage. Thes
 
 
 
-.show operation aeccb322-9bd4-451c-b078-75dae97ad626 details```
+.show operation aeccb322-9bd4-451c-b078-75dae97ad626 details
 
 
 
