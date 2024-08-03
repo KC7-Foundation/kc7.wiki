@@ -1,4 +1,4 @@
-// Update name in employees (check first but dont actually make changes)
+```sql // Update name in employees (check first but dont actually make changes)
 .update table Employees delete D append A with(whatif=true) <|
 let D = Employees
 | where name == "Jessica Primm";
